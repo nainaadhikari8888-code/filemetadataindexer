@@ -24,7 +24,7 @@ int main() {
     MYSQL* conn = mysql_init(nullptr);
 
     if (!mysql_real_connect(conn, "localhost", "root",
-        "btech5@", "file_indexer", 3306, nullptr, 0)) {
+        "pswd", "file_indexer", 3306, nullptr, 0)) {
         cout << "Connection failed: " << mysql_error(conn);
         mysql_close(conn);
         return 1;
