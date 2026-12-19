@@ -1,0 +1,20 @@
+# Compiled files
+*.exe
+*.o
+*.obj
+
+# Local settings
+.env
+config.local
+
+# Logs
+*.log
+
+# Local database backups containing personal data
+database_backup.sql
+
+# VS Code local settings
+.vscode/
+
+# Temporary files
+*.tmp

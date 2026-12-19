@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>File Metadata Indexer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>File Metadata Indexer</h1>
+        <p>Scan, organize and search your files</p>
+    </header>
+
+    <main>
+        <section class="dashboard">
+            <h2>Dashboard</h2>
+            <p>
+                Database Connection:
+                <span id="dbStatus">Checking...</span>
+            </p>
+            <p>Total Indexed Files: <span id="totalFiles">0</span></p>
+
+            <div class="scan-section">
+                <h3>Scan Folder</h3>
+                <input type="text" id="folderPath"
+                    placeholder="Enter folder path">
+                <button id="scanBtn">Scan Folder</button>
+            </div>
+
+            <div class="search-section">
+                <h3>Search Files</h3>
+                <input type="text" id="searchInput"
+                    placeholder="Search by filename">
+
+                <input type="text" id="typeFilter"
+                    placeholder="File type (e.g. .pdf)">
+
+                <input type="number" id="minSize"
+                    placeholder="Minimum size (bytes)">
+
+                <input type="number" id="maxSize"
+                    placeholder="Maximum size (bytes)">
+
+                <button id="searchBtn">Search</button>
+            </div>
+        </section>
+
+        <section class="results">
+            <h2>File Records</h2>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>File Name</th>
+                            <th>File Path</th>
+                            <th>Extension</th>
+                            <th>Size (Bytes)</th>
+                            <th>Modified</th>
+                            <th>Created At</th>
+                            <th>Accessed At</th>
+                            <th>SHA-256 Hash</th>
+                            <th>Open</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="fileTable">
+                        <tr>
+                            <td colspan="9">No files to display yet.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
